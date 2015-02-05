@@ -1,0 +1,1 @@
+Que entorno necesitas para el GLPI
